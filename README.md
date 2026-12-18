@@ -9,12 +9,10 @@ Each Friday test is maintained in a separate folder based on its date.
 ```text
 claude-certification-tests/
 │
-├── 2026-12-18/
-│   ├── task.md
+├── 12-18-2026/
 │   └── solution/
 │
-├── 2026-12-25/
-│   ├── task.md
+├── 25-18-2026/
 │   └── solution/
 │
 └── README.md
