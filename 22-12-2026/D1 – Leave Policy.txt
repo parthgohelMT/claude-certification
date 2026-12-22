@@ -1,0 +1,8 @@
+Document ID: D1
+Title: Leave Policy
+
+[P1] Employees receive 18 paid leaves per year.
+[P2] A medical certificate is required for sick leave
+exceeding 2 consecutive days.
+[P3] Planned leave requests must be submitted at least
+3 working days in advance.
