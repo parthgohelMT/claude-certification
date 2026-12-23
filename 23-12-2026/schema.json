@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": ["billing", "technical", "account", "other"]
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["low", "medium", "high"],
+      "description": "high: service down, payment lost, or security issue. medium: a feature is broken but work can continue. low: question or minor request."
+    },
+    "customer": {
+      "type": ["string", "null"],
+      "description": "Customer name extracted from the ticket. Return null if the name is not provided. Never guess or invent a name."
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "required": ["category", "priority", "customer", "summary"],
+  "additionalProperties": false
+}
